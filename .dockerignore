@@ -1,0 +1,18 @@
+# Backend services (built separately in their own Docker context)
+backend/
+
+# Docker build configs
+docker/
+elk-config/
+monitoring/
+
+# Git
+.git/
+.gitignore
+
+# Dev artifacts
+.next/
+node_modules/
+
+# Misc
+*.md

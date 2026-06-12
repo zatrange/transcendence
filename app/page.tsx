@@ -60,14 +60,14 @@ export default function FirstPage() {
             alt="Card Craze Logo"
             width={500}
             height={140}
-            className="object-contain drop-shadow-2xl"
+            className="object-contain drop-shadow-2xl max-w-full h-auto px-4"
             priority
           />
         </div>
 
         <div className="flex-grow flex flex-col items-center justify-center">
-          <div className="max-w-3xl text-center mb-12 space-y-4">
-            <p className="font-bebas tracking-wide text-white drop-shadow-xl" style={{ fontSize: '60px', minHeight: '72px' }}>
+          <div className="max-w-3xl text-center mb-12 space-y-4 px-4">
+            <p className="font-bebas tracking-wide text-white drop-shadow-xl text-4xl sm:text-5xl md:text-[60px] min-h-[48px] sm:min-h-[60px] md:min-h-[72px]">
               {displayedText}<span className="animate-pulse">|</span>
             </p>
             <p className="text-base md:text-xl leading-relaxed text-white/90 italic">
@@ -78,10 +78,10 @@ export default function FirstPage() {
 
           <Link href="/home" className="group">
             <button
-              className="relative px-12 py-4 text-black font-bold text-lg md:text-xl
-                bg-contain bg-center bg-no-repeat
+              className="relative px-6 py-3 md:px-12 md:py-4 text-black font-bold text-base md:text-xl
+                bg-contain bg-center bg-no-repeat w-[200px] h-[64px] md:w-[250px] md:h-[80px]
                 transition-all duration-300 transform group-hover:scale-105 group-hover:-translate-y-1"
-              style={{ backgroundImage: 'url(/user_m/bottun1.png)', width: '250px', height: '80px' }}
+              style={{ backgroundImage: 'url(/user_m/bottun1.png)' }}
             >
               <span className="font-bebas  tracking-wide text-lg md:text-xl">
                 Go to website

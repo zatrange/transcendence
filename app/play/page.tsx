@@ -22,7 +22,7 @@ export default function PlayModePage() {
   ];
 
   return (
-    <div className="relative w-full min-h-screen bg-black text-white flex flex-col">
+    <div className="relative w-full min-h-screen bg-black text-white flex flex-col overflow-x-hidden">
       
       <div className="absolute inset-0 pointer-events-none z-0">
         <Image

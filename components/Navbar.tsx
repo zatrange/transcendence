@@ -239,7 +239,7 @@ export function Navbar({ activePage = "home" }: NavbarProps) {
   const unreadCount = notifications.length;
 
   return (
-    <nav className="relative z-50 border-b-2 border-[#8208da]/30 bg-[url('/assets/navbar.jpg')]">
+    <nav className="sticky top-0 z-50 shadow-lg border-b-2 border-[#8208da]/30 bg-[url('/assets/navbar.jpg')] bg-cover bg-center">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8 py-3 sm:py-4">
 
 

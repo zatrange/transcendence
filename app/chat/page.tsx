@@ -132,10 +132,10 @@ export default function Chatpage() {
   };
 
   return (
-    <>
+    <div className="flex flex-col min-h-screen overflow-hidden">
       <Navbar activePage="chat" />
       <div
-        className="h-[calc(100vh-56px)] sm:h-[calc(100vh-60px)] bg-cover bg-center flex justify-center relative"
+        className="flex-1 bg-cover bg-center flex justify-center relative w-full"
         style={{ backgroundImage: "url('./assets/bg.jpg')" }}
       >
         <div
@@ -188,6 +188,6 @@ export default function Chatpage() {
           </div>
         </div>
       </div>
-    </>
+    </div>
   );
 }

@@ -39,8 +39,8 @@ services:
     build: ./docker/waf
     container_name: ft_waf
     ports:
-      - "8080:80"
-      - "8443:443"
+      - "9080:80"
+      - "9443:443"
     environment:
       - PARANOIA=2
       - MODSEC_RULE_ENGINE=On
@@ -55,7 +55,7 @@ services:
     networks:
       - ft-network
     healthcheck:
-      test: [ "CMD", "curl", "-f", "https://localhost", "--insecure" ]
+      test: [ "CMD", "curl", "-f", "https://localhost:443", "--insecure" ]
       interval: 30s
       timeout: 10s
       retries: 3

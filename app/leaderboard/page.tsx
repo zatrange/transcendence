@@ -3,19 +3,20 @@ import { Navbar } from "@/components/Navbar";
 import { Leaderboard } from "@/components/Leaderboard";
 import { useState } from 'react';
 import { GameType } from "@/types/dashboard";
+import Footer from "@/components/Footer";
 
 export default function LeaderboardPage() {
   const [activeGame, setActiveGame] = useState<GameType>("uno");
 
   return (
-    <div className="bg-[url('/assets/bg_b3737386.jpg')] relative w-full h-screen">
+    <div className="bg-[url('/assets/bg_b3737386.jpg')] bg-cover bg-center bg-fixed relative w-full min-h-screen flex flex-col overflow-x-hidden">
 
       <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-black to-green-900/20 pointer-events-none" />
 
 
       <Navbar activePage="leaderboard" />
 
-      <div className="relative z-10 mx-auto max-w-7xl pt-4 sm:pt-6 md:pt-8 px-4 sm:px-6 md:px-8 pb-6 overflow-y-auto" style={{ maxHeight: "calc(100vh - 64px)" }}>
+      <div className="relative z-10 flex-grow mx-auto w-full max-w-7xl pt-4 sm:pt-6 md:pt-8 px-4 sm:px-6 md:px-8 pb-6">
         <div className="mb-4 sm:mb-6">
 
           <div className="bg-[url('/assets/bglead.jpg')] p-4 sm:p-6 rounded-lg flex justify-center items-center min-h-[100px] sm:min-h-[120px] md:min-h-[150px]">
@@ -55,6 +56,10 @@ export default function LeaderboardPage() {
         </div>
 
         <Leaderboard activeGame={activeGame}/>
+      </div>
+
+      <div className="relative z-20 w-full mt-auto">
+        <Footer />
       </div>
     </div>
   );

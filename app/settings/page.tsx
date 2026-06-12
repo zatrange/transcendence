@@ -95,7 +95,7 @@ export default function DashboardPage() {
       <Navbar activePage="null" />
 
 
-      <div className="relative z-10 mx-auto max-w-7xl pt-6 px-4 sm:px-6 md:px-8 pb-6">
+      <div className="relative z-10 mx-auto w-full max-w-7xl flex-1 pt-6 px-4 sm:px-6 md:px-8 pb-6">
 
         <div className="mb-6">
           <div

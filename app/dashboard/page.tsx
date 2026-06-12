@@ -68,7 +68,7 @@ export default function DashboardPage() {
   const currentBannerStats = bannerStats[activeGame];
 
   return (
-    <div className="relative w-full min-h-screen bg-black text-white overflow-auto flex flex-col">
+    <div className="relative w-full min-h-screen bg-black text-white overflow-x-hidden flex flex-col">
 
       <div className="absolute inset-0 pointer-events-none">
         <Image
@@ -84,7 +84,7 @@ export default function DashboardPage() {
       <Navbar activePage="dashboard" />
 
 
-      <div className="relative z-10 mx-auto max-w-7xl pt-6 px-4 sm:px-6 md:px-8 pb-6">
+      <div className="relative z-10 flex-grow w-full mx-auto max-w-7xl pt-6 px-4 sm:px-6 md:px-8 pb-6">
 
         <div className="mb-6">
           <div
